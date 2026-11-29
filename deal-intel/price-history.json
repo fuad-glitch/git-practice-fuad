@@ -390,6 +390,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-29T05:45:52Z",
+    "amount": 99.0,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://elevenlabs.io/pricing",
+    "label": null,
+    "stock": "yes",
+    "note": null
    }
   ],
   "hostinger-kvm1": [
@@ -782,6 +792,16 @@
     "label": "24mo upfront",
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-29T05:45:52Z",
+    "amount": 155.76,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.hostinger.com/black-friday-vps-deals",
+    "label": null,
+    "stock": "yes",
+    "note": null
    }
   ],
   "ovhcloud-bf-2026": [
@@ -1112,6 +1132,16 @@
     "type": "seller_page",
     "url": "https://www.ovhcloud.com/en/black-friday/",
     "label": "VPS 2027 from; BF page only",
+    "stock": "unknown",
+    "note": null
+   },
+   {
+    "at": "2026-11-29T05:45:52Z",
+    "amount": 33.68,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.ovhcloud.com/en/black-friday/",
+    "label": null,
     "stock": "unknown",
     "note": null
    }
@@ -1466,6 +1496,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-29T05:45:52Z",
+    "amount": 799.0,
+    "currency": "GBP",
+    "type": "seller_page",
+    "url": "https://www.johnlewis.com/apple-iphone-air-ios-6-5-5g-sim-free-256gb/sky-blue/p114323266",
+    "label": "stock not clearly shown this read",
+    "stock": "unknown",
+    "note": null
    }
   ],
   "adobe-cc-pro-57": [
@@ -1760,6 +1800,16 @@
     "label": "48mo upfront",
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-29T05:45:52Z",
+    "amount": 95.52,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.hostinger.com/web-hosting",
+    "label": null,
+    "stock": "yes",
+    "note": null
    }
   ],
   "iphone-17-256-amazon": [
@@ -1770,6 +1820,16 @@
     "type": "reference_rrp",
     "url": "https://www.apple.com/uk/shop/buy-iphone/iphone-17",
     "label": null,
+    "stock": "unknown",
+    "note": null
+   },
+   {
+    "at": "2026-11-29T05:46:04Z",
+    "amount": 899.0,
+    "currency": "GBP",
+    "type": "reference_rrp",
+    "url": "https://www.apple.com/uk/shop/buy-iphone/iphone-17",
+    "label": "Apple UK iPhone 17 256GB",
     "stock": "unknown",
     "note": null
    }
@@ -1802,6 +1862,28 @@
     "type": "seller_page",
     "url": "https://github.com/features/copilot/plans",
     "label": "Pro plan price; Fusion 30% off banner",
+    "stock": "yes",
+    "note": null
+   },
+   {
+    "at": "2026-11-29T05:45:52Z",
+    "amount": 10.0,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://github.com/features/copilot/plans",
+    "label": "Copilot Pro plan; 30% Fusion banner",
+    "stock": "yes",
+    "note": null
+   }
+  ],
+  "adobe-firefly-pro-50": [
+   {
+    "at": "2026-11-29T05:46:10Z",
+    "amount": 9.99,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.adobe.com/products/firefly/plans.html",
+    "label": "Firefly Pro 50% off first 6 months",
     "stock": "yes",
     "note": null
    }
