@@ -20,10 +20,10 @@
       ],
       "deadline": "1 Dec 2026 (seller page: until Dec 1)",
       "status": "active",
-      "last_checked": "2026-11-29T05:47:00Z",
+      "last_checked": "2026-11-29T21:45:59Z",
       "bd_access": "Card payment; BD availability not verified",
       "primary_source_link": "https://elevenlabs.io/pricing",
-      "last_verified_at": "2026-11-29T20:45:52Z",
+      "last_verified_at": "2026-11-29T21:45:59Z",
       "exact_config": "ElevenLabs Creator, annual billing, 121k credits/month, commercial licence included",
       "payable_price": "$99 first year (card FX extra)",
       "renewal_or_long_term_cost": "$220/yr from year 2 (list price)",
@@ -42,7 +42,7 @@
           "amount": 99.0,
           "currency": "USD",
           "url": "https://elevenlabs.io/pricing",
-          "at": "2026-11-29T20:45:52Z",
+          "at": "2026-11-29T21:45:58Z",
           "type": "seller_page"
         },
         "lowest_observed_by_us": {
@@ -50,7 +50,7 @@
           "currency": "USD",
           "at": "2026-11-26T15:55:00Z",
           "since": "2026-11-26T15:55:00Z",
-          "observations": 54
+          "observations": 55
         },
         "historical_low_claim": {
           "supported": false,
@@ -147,14 +147,14 @@
       ],
       "deadline": "Ends Dec 6 (per page; year not stated)",
       "status": "active",
-      "last_checked": "2026-11-29T05:47:00Z",
+      "last_checked": "2026-11-29T21:45:59Z",
       "primary_source_link": "https://www.adobe.com/products/firefly/plans.html",
       "last_verified_at": "2026-11-29T20:45:52Z",
       "exact_config": "Adobe Firefly Pro",
       "payable_price": "US$9.99/mo first 6 months",
       "renewal_or_long_term_cost": "US$19.99/mo after 6 months",
       "eligibility": "Card; Bangladesh acceptance not verified",
-      "limitations": "Page labels it a Cyber Monday offer; full terms and generation credit limits not read; first 6 months only",
+      "limitations": "Page labels it a Cyber Monday offer; full terms and generation credit limits not read; first 6 months only | 2026-11-29T21:45Z: re-read not conclusive (page truncated/localised/category only); last_verified_at unchanged.",
       "provisional_rating": "Good",
       "recovery": {
         "attempts": [
@@ -278,9 +278,9 @@
       ],
       "deadline": "31 Dec 2026",
       "status": "active",
-      "last_checked": "2026-11-29T05:47:00Z",
+      "last_checked": "2026-11-29T21:45:59Z",
       "primary_source_link": "https://github.com/features/copilot/plans",
-      "last_verified_at": "2026-11-29T20:45:52Z",
+      "last_verified_at": "2026-11-29T21:45:59Z",
       "exact_config": "GitHub Copilot (Pro $10, Pro+ $39, Max $100/mo); 30% off Copilot Fusion usage",
       "payable_price": "30% off Fusion usage credits; plan prices unchanged",
       "renewal_or_long_term_cost": "plan prices unchanged; discount ends 31 Dec",
@@ -681,14 +681,14 @@
       ],
       "deadline": "1 Dec 2026 (pepper.pl)",
       "status": "active",
-      "last_checked": "2026-11-29T05:47:00Z",
+      "last_checked": "2026-11-29T21:45:59Z",
       "primary_source_link": "https://www.ovhcloud.com/en/black-friday/",
       "last_verified_at": "2026-11-29T20:45:52Z",
       "exact_config": "OVHcloud SYS-2 dedicated: Xeon-D 2141I 8c/16t, 32-128GB DDR4 ECC, 2x512GB-2x1.92TB NVMe soft RAID, 1Gbps",
       "payable_price": "$33.68/mo first year (was $42.10, 20% off); setup fee not stated on page",
       "renewal_or_long_term_cost": "Reverts to ~$42.10/mo after first year (page list price)",
       "eligibility": "Global; Bangladesh card/PayPal acceptance not verified",
-      "limitations": "Entry config price; RAM/storage options change price; end date not stated on page. Also VPS 2027 from $4.54/mo (up to 8 vCores/24GB/200GB NVMe, 28 locations, unlimited traffic). Rise-4 $177 (15% off). 27 Nov re-read: no setup fee listed for SYS-2. | 27 Nov 18:46Z: page re-read but showed VPS 2027 from $4.54/mo + free backups 3 months; Kimsufi $17 price not visible, so not re-confirmed (last_verified_at unchanged). | 23:46Z: page read truncated; Kimsufi/SYS-2 price not visible, not re-confirmed (last_verified_at unchanged). | 00:46Z: SYS-2 $33.68 (was $42.10) re-read; page truncated, Kimsufi KS-LE-1 not visible. | 01:46Z: SYS-2 $33.68 re-read, SYS-GAME-1 $47.01 (was $55.30); no Kimsufi listing visible; end date not on page. last_verified_at updated. | 04:50Z: SYS-2 $33.68/mo read again; end date not shown (page truncated), setup fees not stated. | 2026-11-28T07:46Z: SYS-2 $33.68/mo first year re-read (20% off $42.10), no setup fee stated, end date not shown on page; last_verified_at refreshed. [28 Nov 08:50Z re-read: page now lists VPS 2027 from $4.54/mo; $33.68 tier not re-confirmed, last_verified_at unchanged] | 28 Nov 18:46Z: read truncated, SYS-2 price not visible; not re-confirmed (last_verified_at unchanged). [28 Nov 19:50Z read: BF page truncated, $4.54/mo VPS-2027 listed; $33.68 deal not re-confirmed] [2026-11-29T08:46:20Z] monitor read showed VPS 2027 from $4.54/mo page but not the $33.68 line; last_verified_at unchanged.",
+      "limitations": "Entry config price; RAM/storage options change price; end date not stated on page. Also VPS 2027 from $4.54/mo (up to 8 vCores/24GB/200GB NVMe, 28 locations, unlimited traffic). Rise-4 $177 (15% off). 27 Nov re-read: no setup fee listed for SYS-2. | 27 Nov 18:46Z: page re-read but showed VPS 2027 from $4.54/mo + free backups 3 months; Kimsufi $17 price not visible, so not re-confirmed (last_verified_at unchanged). | 23:46Z: page read truncated; Kimsufi/SYS-2 price not visible, not re-confirmed (last_verified_at unchanged). | 00:46Z: SYS-2 $33.68 (was $42.10) re-read; page truncated, Kimsufi KS-LE-1 not visible. | 01:46Z: SYS-2 $33.68 re-read, SYS-GAME-1 $47.01 (was $55.30); no Kimsufi listing visible; end date not on page. last_verified_at updated. | 04:50Z: SYS-2 $33.68/mo read again; end date not shown (page truncated), setup fees not stated. | 2026-11-28T07:46Z: SYS-2 $33.68/mo first year re-read (20% off $42.10), no setup fee stated, end date not shown on page; last_verified_at refreshed. [28 Nov 08:50Z re-read: page now lists VPS 2027 from $4.54/mo; $33.68 tier not re-confirmed, last_verified_at unchanged] | 28 Nov 18:46Z: read truncated, SYS-2 price not visible; not re-confirmed (last_verified_at unchanged). [28 Nov 19:50Z read: BF page truncated, $4.54/mo VPS-2027 listed; $33.68 deal not re-confirmed] [2026-11-29T08:46:20Z] monitor read showed VPS 2027 from $4.54/mo page but not the $33.68 line; last_verified_at unchanged. | 2026-11-29T21:45Z: re-read not conclusive (page truncated/localised/category only); last_verified_at unchanged.",
       "provisional_rating": "Good",
       "deadline_utc": "2026-12-01T23:59:00Z",
       "price_intel": {
@@ -798,9 +798,9 @@
       ],
       "deadline": "14 Dec 2026 (FAQ)",
       "status": "active",
-      "last_checked": "2026-11-29T05:47:00Z",
+      "last_checked": "2026-11-29T21:45:59Z",
       "primary_source_link": "https://www.hostinger.com/black-friday-vps-deals",
-      "last_verified_at": "2026-11-29T20:45:52Z",
+      "last_verified_at": "2026-11-29T21:45:59Z",
       "exact_config": "KVM 1: 1 vCPU, 4GB RAM, 50GB NVMe, 4TB bandwidth (KVM 2: 2 vCPU/8GB/100GB, $8.79/mo, renews $14.99)",
       "payable_price": "$155.76 upfront for 24 months ($6.49/mo; list $19.49)",
       "renewal_or_long_term_cost": "$11.99/mo after 24 months",
@@ -819,7 +819,7 @@
           "amount": 155.76,
           "currency": "USD",
           "url": "https://www.hostinger.com/black-friday-vps-deals",
-          "at": "2026-11-29T20:45:52Z",
+          "at": "2026-11-29T21:45:59Z",
           "type": "seller_page"
         },
         "lowest_observed_by_us": {
@@ -827,7 +827,7 @@
           "currency": "USD",
           "at": "2026-11-26T15:55:00Z",
           "since": "2026-11-26T15:55:00Z",
-          "observations": 54
+          "observations": 55
         },
         "historical_low_claim": {
           "supported": false,
@@ -852,9 +852,9 @@
       ],
       "deadline": "14 Dec 2026",
       "status": "active",
-      "last_checked": "2026-11-29T05:47:00Z",
+      "last_checked": "2026-11-29T21:45:59Z",
       "primary_source_link": "https://www.hostinger.com/web-hosting",
-      "last_verified_at": "2026-11-29T20:45:52Z",
+      "last_verified_at": "2026-11-29T21:45:59Z",
       "exact_config": "Hostinger Premium web hosting, 48-month term",
       "payable_price": "$95.52 upfront for 48 months ($1.99/mo)",
       "renewal_or_long_term_cost": "Renews $10.99/mo for the same term",
@@ -924,7 +924,7 @@
           "amount": 95.52,
           "currency": "USD",
           "url": "https://www.hostinger.com/web-hosting",
-          "at": "2026-11-29T20:45:52Z",
+          "at": "2026-11-29T21:45:59Z",
           "type": "seller_page"
         },
         "lowest_observed_by_us": {
@@ -932,7 +932,7 @@
           "currency": "USD",
           "at": "2026-11-28T09:45:51Z",
           "since": "2026-11-28T07:46:20Z",
-          "observations": 35
+          "observations": 36
         },
         "historical_low_claim": {
           "supported": false,
@@ -957,14 +957,14 @@
       ],
       "deadline": "14 Dec 2026",
       "status": "active",
-      "last_checked": "2026-11-28T00:46:00Z",
+      "last_checked": "2026-11-29T21:45:59Z",
       "primary_source_link": "https://www.hostinger.com/domain-name-search",
       "last_verified_at": "2026-11-29T20:45:52Z",
       "exact_config": "Hostinger .com domain $0.01",
       "payable_price": "$0.01 for .com with 3-year term",
       "renewal_or_long_term_cost": "Renews $19.99/yr; no end date stated",
       "eligibility": "Hostinger accepts cards; Bangladesh not verified",
-      "limitations": "Only with 3-year term; renewal normal; domain count/eligibility terms not read",
+      "limitations": "Only with 3-year term; renewal normal; domain count/eligibility terms not read | 2026-11-29T21:45Z: re-read not conclusive (page truncated/localised/category only); last_verified_at unchanged.",
       "provisional_rating": "Not worthwhile",
       "deadline_utc": "2026-12-14T23:59:00Z",
       "recovery": {
@@ -1123,14 +1123,14 @@
       ],
       "deadline": "not stated by seller",
       "status": "active",
-      "last_checked": "2026-11-29T05:47:00Z",
+      "last_checked": "2026-11-29T21:45:59Z",
       "primary_source_link": "https://www.johnlewis.com/apple-iphone-air-ios-6-5-5g-sim-free-256gb/sky-blue/p114323266",
       "last_verified_at": "2026-11-29T20:45:52Z",
       "exact_config": "iPhone Air 256GB, Sky Blue, new, eSIM-only",
       "payable_price": "£799.00 (delivery promo code per page)",
       "renewal_or_long_term_cost": "n/a; 2-year guarantee labelled at John Lewis",
       "eligibility": "UK retail; London delivery/John Lewis Oxford St collection (store availability not checked); UK payment",
-      "limitations": "Light Gold out of stock; Sky Blue add-to-basket shown, no stock count; deadline not stated; London store C&C availability not named; eSIM-only 27 Nov 08:50Z recheck: page text truncated, price/stock not readable this run (prior V3 read stands). 27 Nov 12:50Z: page text again truncated (nav only); Apple UK ref £1,099 re-read. 2026-11-27T13:46Z: price £799, Sky Blue add-to-basket, London M25 delivery re-read (unchanged). | 2026-11-27T22:45Z re-read failed (page truncated, price not in extracted text); last_verified_at unchanged. | 23:46Z: price £799 re-read; live stock/London delivery not stated on page (Sky Blue shown; Light Gold out of stock). | 2026-11-28T00:46Z: re-read failed (page 279k chars, product details not in extracted text); last_verified_at unchanged. | 2026-11-28T01:46Z: re-read OK, £799, add-to-basket, London M25 delivery listed. | 2026-11-28 monitor read truncated (page 279k chars); not re-confirmed. [2026-11-28T05:45Z: JL page read truncated (279k chars); last_verified_at unchanged.] | 28 Nov 12:50Z re-read truncated (page 279k chars), not re-confirmed; stale. | 29 Nov 05:46Z: price £799 re-read OK, Click&Collect/delivery listed; live stock for Sky Blue not clearly shown this read (stock check keeps 03:46Z timestamp).",
+      "limitations": "Light Gold out of stock; Sky Blue add-to-basket shown, no stock count; deadline not stated; London store C&C availability not named; eSIM-only 27 Nov 08:50Z recheck: page text truncated, price/stock not readable this run (prior V3 read stands). 27 Nov 12:50Z: page text again truncated (nav only); Apple UK ref £1,099 re-read. 2026-11-27T13:46Z: price £799, Sky Blue add-to-basket, London M25 delivery re-read (unchanged). | 2026-11-27T22:45Z re-read failed (page truncated, price not in extracted text); last_verified_at unchanged. | 23:46Z: price £799 re-read; live stock/London delivery not stated on page (Sky Blue shown; Light Gold out of stock). | 2026-11-28T00:46Z: re-read failed (page 279k chars, product details not in extracted text); last_verified_at unchanged. | 2026-11-28T01:46Z: re-read OK, £799, add-to-basket, London M25 delivery listed. | 2026-11-28 monitor read truncated (page 279k chars); not re-confirmed. [2026-11-28T05:45Z: JL page read truncated (279k chars); last_verified_at unchanged.] | 28 Nov 12:50Z re-read truncated (page 279k chars), not re-confirmed; stale. | 29 Nov 05:46Z: price £799 re-read OK, Click&Collect/delivery listed; live stock for Sky Blue not clearly shown this read (stock check keeps 03:46Z timestamp). | 2026-11-29T21:45Z: re-read not conclusive (page truncated/localised/category only); last_verified_at unchanged.",
       "provisional_rating": "Strong (record low per TechRadar)",
       "checks": {
         "price": {
@@ -1171,16 +1171,16 @@
         "current_price": {
           "amount": 799.0,
           "currency": "GBP",
-          "url": "https://www.johnlewis.com/apple-iphone-air-ios-6-5-5g-sim-free-256gb/sky-blue/p114323266",
-          "at": "2026-11-29T20:45:52Z",
-          "type": "seller_page"
+          "url": "https://www.johnlewis.com/search?search-term=iphone%20air",
+          "at": "2026-11-29T21:45:59Z",
+          "type": "category_page"
         },
         "lowest_observed_by_us": {
           "amount": 799,
           "currency": "GBP",
           "at": "2026-11-26T16:46:00Z",
           "since": "2026-11-26T16:46:00Z",
-          "observations": 50
+          "observations": 51
         },
         "historical_low_claim": {
           "supported": false,
