@@ -380,6 +380,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-29T04:45:56Z",
+    "amount": 99.0,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://elevenlabs.io/pricing",
+    "label": null,
+    "stock": "yes",
+    "note": null
    }
   ],
   "hostinger-kvm1": [
@@ -762,6 +772,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-29T04:45:56Z",
+    "amount": 155.76,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.hostinger.com/black-friday-vps-deals",
+    "label": "24mo upfront",
+    "stock": "yes",
+    "note": null
    }
   ],
   "ovhcloud-bf-2026": [
@@ -1082,6 +1102,16 @@
     "type": "seller_page",
     "url": "https://www.ovhcloud.com/en/black-friday/",
     "label": null,
+    "stock": "unknown",
+    "note": null
+   },
+   {
+    "at": "2026-11-29T04:45:56Z",
+    "amount": 4.54,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.ovhcloud.com/en/black-friday/",
+    "label": "VPS 2027 from; BF page only",
     "stock": "unknown",
     "note": null
    }
@@ -1426,6 +1456,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-29T04:45:56Z",
+    "amount": 799.0,
+    "currency": "GBP",
+    "type": "seller_page",
+    "url": "https://www.johnlewis.com/apple-iphone-air-ios-6-5-5g-sim-free-256gb/sky-blue/p114323266",
+    "label": null,
+    "stock": "yes",
+    "note": null
    }
   ],
   "adobe-cc-pro-57": [
@@ -1710,6 +1750,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-29T04:45:56Z",
+    "amount": 95.52,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.hostinger.com/web-hosting",
+    "label": "48mo upfront",
+    "stock": "yes",
+    "note": null
    }
   ],
   "iphone-17-256-amazon": [
@@ -1742,6 +1792,16 @@
     "type": "seller_page",
     "url": "https://github.com/features/copilot/plans",
     "label": "Pro plan; Fusion 30% off banner",
+    "stock": "yes",
+    "note": null
+   },
+   {
+    "at": "2026-11-29T04:45:56Z",
+    "amount": 10.0,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://github.com/features/copilot/plans",
+    "label": "Pro plan price; Fusion 30% off banner",
     "stock": "yes",
     "note": null
    }
