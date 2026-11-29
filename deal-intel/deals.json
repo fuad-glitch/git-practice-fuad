@@ -23,7 +23,7 @@
    "last_checked": "2026-11-29T00:46:00Z",
    "bd_access": "Card payment; BD availability not verified",
    "primary_source_link": "https://elevenlabs.io/pricing",
-   "last_verified_at": "2026-11-29T00:46:00Z",
+   "last_verified_at": "2026-11-29T01:46:24Z",
    "exact_config": "ElevenLabs Creator, annual billing, 121k credits/month, commercial licence included",
    "payable_price": "$99 first year (card FX extra)",
    "renewal_or_long_term_cost": "$220/yr from year 2 (list price)",
@@ -42,7 +42,7 @@
      "amount": 99.0,
      "currency": "USD",
      "url": "https://elevenlabs.io/pricing",
-     "at": "2026-11-29T00:45:45Z",
+     "at": "2026-11-29T01:45:55Z",
      "type": "seller_page"
     },
     "lowest_observed_by_us": {
@@ -50,7 +50,7 @@
      "currency": "USD",
      "at": "2026-11-26T15:55:00Z",
      "since": "2026-11-26T15:55:00Z",
-     "observations": 34
+     "observations": 35
     },
     "historical_low_claim": {
      "supported": false,
@@ -331,11 +331,6 @@
    "recovery": {
     "attempts": [
      {
-      "at": "2026-11-27T16:46:05Z",
-      "result": "no_new_info",
-      "reason": "Not retried beyond deal article; Runway page not read this run"
-     },
-     {
       "at": "2026-11-27T22:46:00Z",
       "result": "no_new_info",
       "reason": "No official page confirming this offer found in this run; deal articles are not V3"
@@ -379,11 +374,16 @@
       "at": "2026-11-29T00:46:03Z",
       "result": "temporary",
       "reason": "runwayml.com redirects to runway.com, host not resolvable (outside allowed domains)"
+     },
+     {
+      "at": "2026-11-29T01:46:11Z",
+      "result": "temporary",
+      "reason": "runwayml.com redirects to runway.com, which does not resolve in this session's network allowlist"
      }
     ],
     "last_result": "temporary",
-    "last_reason": "runwayml.com redirects to runway.com, host not resolvable (outside allowed domains)",
-    "next_check_after": "2026-11-29T03:46:03Z",
+    "last_reason": "runwayml.com redirects to runway.com, which does not resolve in this session's network allowlist",
+    "next_check_after": "2026-11-29T04:46:11Z",
     "parked": false
    }
   },
@@ -537,11 +537,16 @@
       "at": "2026-11-29T00:46:03Z",
       "result": "temporary",
       "reason": "cometapi.com host not resolvable (outside allowed network domains)"
+     },
+     {
+      "at": "2026-11-29T01:46:11Z",
+      "result": "temporary",
+      "reason": "cometapi.com does not resolve in this session's network allowlist"
      }
     ],
     "last_result": "temporary",
-    "last_reason": "cometapi.com host not resolvable (outside allowed network domains)",
-    "next_check_after": "2026-11-29T03:46:03Z",
+    "last_reason": "cometapi.com does not resolve in this session's network allowlist",
+    "next_check_after": "2026-11-29T04:46:11Z",
     "parked": false,
     "why_unverified": "Seller page repeatedly unreadable (cometapi.com not resolvable from this session network); no alternative primary source confirmed it. Rechecked every 12h or when discovery finds new evidence."
    }
@@ -621,7 +626,7 @@
    "status": "active",
    "last_checked": "2026-11-29T00:46:00Z",
    "primary_source_link": "https://www.ovhcloud.com/en/black-friday/",
-   "last_verified_at": "2026-11-29T00:46:00Z",
+   "last_verified_at": "2026-11-29T01:46:24Z",
    "exact_config": "OVHcloud SYS-2 dedicated: Xeon-D 2141I 8c/16t, 32-128GB DDR4 ECC, 2x512GB-2x1.92TB NVMe soft RAID, 1Gbps",
    "payable_price": "$33.68/mo first year (was $42.10, 20% off); setup fee not stated on page",
    "renewal_or_long_term_cost": "Reverts to ~$42.10/mo after first year (page list price)",
@@ -640,7 +645,7 @@
      "amount": 33.68,
      "currency": "USD",
      "url": "https://www.ovhcloud.com/en/black-friday/",
-     "at": "2026-11-29T00:45:45Z",
+     "at": "2026-11-29T01:45:55Z",
      "type": "seller_page"
     },
     "lowest_observed_by_us": {
@@ -648,7 +653,7 @@
      "currency": "USD",
      "at": "2026-11-28T21:46:15Z",
      "since": "2026-11-27T14:50:00Z",
-     "observations": 28
+     "observations": 29
     },
     "historical_low_claim": {
      "supported": false,
@@ -732,7 +737,7 @@
    "status": "active",
    "last_checked": "2026-11-29T00:46:00Z",
    "primary_source_link": "https://www.hostinger.com/black-friday-vps-deals",
-   "last_verified_at": "2026-11-29T00:46:00Z",
+   "last_verified_at": "2026-11-29T01:46:24Z",
    "exact_config": "KVM 1: 1 vCPU, 4GB RAM, 50GB NVMe, 4TB bandwidth (KVM 2: 2 vCPU/8GB/100GB, $8.79/mo, renews $14.99)",
    "payable_price": "$155.76 upfront for 24 months ($6.49/mo; list $19.49)",
    "renewal_or_long_term_cost": "$11.99/mo after 24 months",
@@ -751,7 +756,7 @@
      "amount": 155.76,
      "currency": "USD",
      "url": "https://www.hostinger.com/black-friday-vps-deals",
-     "at": "2026-11-29T00:45:45Z",
+     "at": "2026-11-29T01:45:55Z",
      "type": "seller_page"
     },
     "lowest_observed_by_us": {
@@ -759,7 +764,7 @@
      "currency": "USD",
      "at": "2026-11-26T15:55:00Z",
      "since": "2026-11-26T15:55:00Z",
-     "observations": 34
+     "observations": 35
     },
     "historical_low_claim": {
      "supported": false,
@@ -786,7 +791,7 @@
    "status": "active",
    "last_checked": "2026-11-29T00:46:00Z",
    "primary_source_link": "https://www.hostinger.com/web-hosting",
-   "last_verified_at": "2026-11-29T00:46:00Z",
+   "last_verified_at": "2026-11-29T01:46:24Z",
    "exact_config": "Hostinger Premium web hosting, 48-month term",
    "payable_price": "$95.52 upfront for 48 months ($1.99/mo)",
    "renewal_or_long_term_cost": "Renews $10.99/mo for the same term",
@@ -796,11 +801,6 @@
    "deadline_utc": "2026-12-14T23:59:00Z",
    "recovery": {
     "attempts": [
-     {
-      "at": "2026-11-27T16:46:05Z",
-      "result": "no_new_info",
-      "reason": "Not retried this run"
-     },
      {
       "at": "2026-11-27T22:46:00Z",
       "result": "no_new_info",
@@ -845,10 +845,15 @@
       "at": "2026-11-29T00:46:03Z",
       "result": "verified",
       "reason": "re-read hostinger.com/web-hosting: Premium $95.52/48mo, renews $10.99/mo"
+     },
+     {
+      "at": "2026-11-29T01:46:11Z",
+      "result": "verified",
+      "reason": "Re-read 95.52 USD/48mo, renews 10.99/mo on hostinger.com/web-hosting"
      }
     ],
     "last_result": "verified",
-    "last_reason": "re-read hostinger.com/web-hosting: Premium $95.52/48mo, renews $10.99/mo",
+    "last_reason": "Re-read 95.52 USD/48mo, renews 10.99/mo on hostinger.com/web-hosting",
     "parked": false
    },
    "price_intel": {
@@ -856,7 +861,7 @@
      "amount": 95.52,
      "currency": "USD",
      "url": "https://www.hostinger.com/web-hosting",
-     "at": "2026-11-29T00:46:03Z",
+     "at": "2026-11-29T01:46:11Z",
      "type": "seller_page"
     },
     "lowest_observed_by_us": {
@@ -864,7 +869,7 @@
      "currency": "USD",
      "at": "2026-11-28T09:45:51Z",
      "since": "2026-11-28T07:46:20Z",
-     "observations": 17
+     "observations": 18
     },
     "historical_low_claim": {
      "supported": false,
@@ -1020,7 +1025,7 @@
    "status": "active",
    "last_checked": "2026-11-29T00:46:00Z",
    "primary_source_link": "https://www.johnlewis.com/apple-iphone-air-ios-6-5-5g-sim-free-256gb/sky-blue/p114323266",
-   "last_verified_at": "2026-11-29T00:46:00Z",
+   "last_verified_at": "2026-11-29T01:46:24Z",
    "exact_config": "iPhone Air 256GB, Sky Blue, new, eSIM-only",
    "payable_price": "£799.00 (delivery promo code per page)",
    "renewal_or_long_term_cost": "n/a; 2-year guarantee labelled at John Lewis",
@@ -1067,7 +1072,7 @@
      "amount": 799.0,
      "currency": "GBP",
      "url": "https://www.johnlewis.com/apple-iphone-air-ios-6-5-5g-sim-free-256gb/sky-blue/p114323266",
-     "at": "2026-11-29T00:45:45Z",
+     "at": "2026-11-29T01:45:55Z",
      "type": "seller_page"
     },
     "lowest_observed_by_us": {
@@ -1075,7 +1080,7 @@
      "currency": "GBP",
      "at": "2026-11-26T16:46:00Z",
      "since": "2026-11-26T16:46:00Z",
-     "observations": 30
+     "observations": 31
     },
     "historical_low_claim": {
      "supported": false,
@@ -1489,12 +1494,17 @@
       "at": "2026-11-29T00:46:03Z",
       "result": "blocked",
       "reason": "Amazon UK blocked; no seller page readable"
+     },
+     {
+      "at": "2026-11-29T01:46:11Z",
+      "result": "no_new_info",
+      "reason": "Apple UK buy-mac pages list configs and a gift-card promo (27-30 Nov) but no prices; Amazon UK blocked to automated reads"
      }
     ],
-    "last_result": "blocked",
-    "last_reason": "Amazon UK blocked; no seller page readable",
-    "next_check_after": "2026-11-29T12:46:03Z",
-    "parked": true,
+    "last_result": "no_new_info",
+    "last_reason": "Apple UK buy-mac pages list configs and a gift-card promo (27-30 Nov) but no prices; Amazon UK blocked to automated reads",
+    "next_check_after": "2026-11-29T13:46:11Z",
+    "parked": false,
     "alternatives_to_try": "WebFetch of the same page; manufacturer/official store page for the same item; another authorised UK retailer's product page; provider's official pricing, help, blog or newsroom page",
     "why_unverified": "Seller page repeatedly unreadable (Amazon UK blocked; no seller page readable); no alternative primary source confirmed it. Rechecked every 12h or when discovery finds new evidence."
    }
@@ -1589,11 +1599,16 @@
       "at": "2026-11-29T00:46:03Z",
       "result": "no_new_info",
       "reason": "no seller page read; article-only evidence"
+     },
+     {
+      "at": "2026-11-29T01:46:11Z",
+      "result": "no_new_info",
+      "reason": "Apple UK buy-mac pages list configs and a gift-card promo (27-30 Nov) but no prices; Amazon UK blocked to automated reads"
      }
     ],
     "last_result": "no_new_info",
-    "last_reason": "no seller page read; article-only evidence",
-    "next_check_after": "2026-11-29T12:46:03Z",
+    "last_reason": "Apple UK buy-mac pages list configs and a gift-card promo (27-30 Nov) but no prices; Amazon UK blocked to automated reads",
+    "next_check_after": "2026-11-29T13:46:11Z",
     "parked": false
    }
   },
@@ -1649,11 +1664,6 @@
    "recovery": {
     "attempts": [
      {
-      "at": "2026-11-27T16:46:05Z",
-      "result": "no_new_info",
-      "reason": "Apple UK page lists M6 14in 16GB/1TB but no prices shown; Amazon UK blocked"
-     },
-     {
       "at": "2026-11-27T22:45:53Z",
       "result": "blocked",
       "reason": "Amazon UK blocks automated reads"
@@ -1697,12 +1707,17 @@
       "at": "2026-11-29T00:46:03Z",
       "result": "blocked",
       "reason": "Amazon UK blocked; Apple UK lists 14in M6 16GB/1TB config but no price readable"
+     },
+     {
+      "at": "2026-11-29T01:46:11Z",
+      "result": "no_new_info",
+      "reason": "Apple UK buy-mac pages list configs and a gift-card promo (27-30 Nov) but no prices; Amazon UK blocked to automated reads"
      }
     ],
-    "last_result": "blocked",
-    "last_reason": "Amazon UK blocked; Apple UK lists 14in M6 16GB/1TB config but no price readable",
-    "next_check_after": "2026-11-29T12:46:03Z",
-    "parked": true,
+    "last_result": "no_new_info",
+    "last_reason": "Apple UK buy-mac pages list configs and a gift-card promo (27-30 Nov) but no prices; Amazon UK blocked to automated reads",
+    "next_check_after": "2026-11-29T13:46:11Z",
+    "parked": false,
     "alternatives_to_try": "WebFetch of the same page; manufacturer/official store page for the same item; another authorised UK retailer's product page; provider's official pricing, help, blog or newsroom page",
     "why_unverified": "Seller page repeatedly unreadable (Amazon UK blocked; Apple UK lists 14in M6 16GB/1TB config but no price readable); no alternative primary source confirmed it. Rechecked every 12h or when discovery finds new evidence."
    }
@@ -1759,11 +1774,6 @@
    "recovery": {
     "attempts": [
      {
-      "at": "2026-11-27T16:46:05Z",
-      "result": "no_new_info",
-      "reason": "Apple UK MacBook Pro page lists 16in M5 Pro 24GB/1TB but no prices; Amazon UK blocked"
-     },
-     {
       "at": "2026-11-27T22:45:53Z",
       "result": "blocked",
       "reason": "Amazon UK blocks automated reads"
@@ -1807,12 +1817,17 @@
       "at": "2026-11-29T00:46:03Z",
       "result": "blocked",
       "reason": "Amazon UK blocked; Apple UK buy-mac page lists 16in M5 Pro 24GB/1TB config but no UK price in fetch; not same-seller confirmation"
+     },
+     {
+      "at": "2026-11-29T01:46:11Z",
+      "result": "no_new_info",
+      "reason": "Apple UK buy-mac pages list configs and a gift-card promo (27-30 Nov) but no prices; Amazon UK blocked to automated reads"
      }
     ],
-    "last_result": "blocked",
-    "last_reason": "Amazon UK blocked; Apple UK buy-mac page lists 16in M5 Pro 24GB/1TB config but no UK price in fetch; not same-seller confirmation",
-    "next_check_after": "2026-11-29T12:46:03Z",
-    "parked": true,
+    "last_result": "no_new_info",
+    "last_reason": "Apple UK buy-mac pages list configs and a gift-card promo (27-30 Nov) but no prices; Amazon UK blocked to automated reads",
+    "next_check_after": "2026-11-29T13:46:11Z",
+    "parked": false,
     "alternatives_to_try": "WebFetch of the same page; manufacturer/official store page for the same item; another authorised UK retailer's product page; provider's official pricing, help, blog or newsroom page",
     "why_unverified": "Seller page repeatedly unreadable (Amazon UK blocked; Apple UK buy-mac page lists 16in M5 Pro 24GB/1TB config but no UK price in fetch; not same-seller confirmation); no alternative primary source confirmed it. Rechecked every 12h or when discovery finds new evidence."
    }
@@ -1913,13 +1928,18 @@
       "at": "2026-11-29T00:46:03Z",
       "result": "blocked",
       "reason": "Back Market returned HTTP 403"
+     },
+     {
+      "at": "2026-11-29T01:46:11Z",
+      "result": "blocked",
+      "reason": "Back Market UK returned 403"
      }
     ],
     "last_result": "blocked",
-    "last_reason": "Back Market returned HTTP 403",
-    "next_check_after": "2026-11-29T12:46:03Z",
+    "last_reason": "Back Market UK returned 403",
+    "next_check_after": "2026-11-29T13:46:11Z",
     "parked": true,
-    "why_unverified": "Seller page repeatedly unreadable (Back Market returned HTTP 403); no alternative primary source confirmed it. Rechecked every 12h or when discovery finds new evidence."
+    "why_unverified": "Seller page repeatedly unreadable (Back Market UK returned 403); no alternative primary source confirmed it. Rechecked every 12h or when discovery finds new evidence."
    }
   },
   {
@@ -2157,10 +2177,10 @@
  ],
  "policy": "No Strong/Exceptional without a primary-source check (V3). Deal articles are for discovery only. Unconfirmed prices are UNVERIFIED and not ranked.",
  "policy_cd": "C/D: four checks (price, exact_config, stock_purchasable, london_fulfilment). A category page is price discovery only. BUY NOW only when all four are verified and the rating is Exceptional.",
- "last_checked": "2026-11-29T00:46:00Z",
+ "last_checked": "2026-11-29T01:46:24Z",
  "workflow": {
-  "last_deep_cycle_at": "2026-11-29T00:46:03Z",
-  "deep_cycles_done": 14,
+  "last_deep_cycle_at": "2026-11-29T01:46:24Z",
+  "deep_cycles_done": 15,
   "discovery_rotation": [
    "A",
    "B",
