@@ -720,6 +720,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-30T14:45:49Z",
+    "amount": 99.0,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://elevenlabs.io/pricing",
+    "label": "Creator annual first year",
+    "stock": "yes",
+    "note": null
    }
   ],
   "hostinger-kvm1": [
@@ -1442,6 +1452,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-30T14:45:49Z",
+    "amount": 155.76,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.hostinger.com/black-friday-vps-deals",
+    "label": "KVM1 24mo upfront",
+    "stock": "yes",
+    "note": null
    }
   ],
   "ovhcloud-bf-2026": [
@@ -2053,6 +2073,16 @@
     "url": "https://www.ovhcloud.com/en/black-friday/",
     "label": null,
     "stock": "yes",
+    "note": null
+   },
+   {
+    "at": "2026-11-30T14:45:49Z",
+    "amount": 33.68,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.ovhcloud.com/en/black-friday/",
+    "label": "SYS-2 first year monthly",
+    "stock": "unknown",
     "note": null
    }
   ],
