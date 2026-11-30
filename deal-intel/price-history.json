@@ -600,6 +600,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-30T02:46:03Z",
+    "amount": 99.0,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://elevenlabs.io/pricing",
+    "label": "Creator annual first year",
+    "stock": "yes",
+    "note": null
    }
   ],
   "hostinger-kvm1": [
@@ -1202,6 +1212,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-30T02:46:03Z",
+    "amount": 155.76,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.hostinger.com/black-friday-vps-deals",
+    "label": null,
+    "stock": "yes",
+    "note": null
    }
   ],
   "ovhcloud-bf-2026": [
@@ -1713,6 +1733,16 @@
     "url": "https://www.ovhcloud.com/en/black-friday/",
     "label": null,
     "stock": "unknown",
+    "note": null
+   },
+   {
+    "at": "2026-11-30T02:46:03Z",
+    "amount": 33.68,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.ovhcloud.com/en/black-friday/",
+    "label": null,
+    "stock": "yes",
     "note": null
    }
   ],
@@ -2750,6 +2780,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-30T02:46:03Z",
+    "amount": 95.52,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.hostinger.com/web-hosting",
+    "label": null,
+    "stock": "yes",
+    "note": null
    }
   ],
   "iphone-17-256-amazon": [
@@ -2904,6 +2944,16 @@
     "label": "Pro plan; Fusion 30% off to Dec 31",
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-30T02:46:03Z",
+    "amount": 10.0,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://github.com/features/copilot/plans",
+    "label": "Pro plan unchanged",
+    "stock": "yes",
+    "note": null
    }
   ],
   "adobe-firefly-pro-50": [
@@ -3026,6 +3076,16 @@
     "label": null,
     "stock": "yes",
     "note": null
+   },
+   {
+    "at": "2026-11-30T02:46:03Z",
+    "amount": 9.99,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.adobe.com/products/firefly/plans.html",
+    "label": null,
+    "stock": "yes",
+    "note": null
    }
   ],
   "hostinger-com-001": [
@@ -3111,6 +3171,16 @@
    },
    {
     "at": "2026-11-30T01:45:46Z",
+    "amount": 0.01,
+    "currency": "USD",
+    "type": "seller_page",
+    "url": "https://www.hostinger.com/domain-name-search",
+    "label": null,
+    "stock": "yes",
+    "note": null
+   },
+   {
+    "at": "2026-11-30T02:46:03Z",
     "amount": 0.01,
     "currency": "USD",
     "type": "seller_page",
